@@ -1,6 +1,30 @@
 {
     "PAGE": {
-        "TITLE": "Traduzindo meu site Angular"
+        "TITLE": "Traduzindo meu site Angular",
+        "LANGUAGE_PICKER": "Escolha o Idioma do Site:"
+    },
+    "LANGUAGES": {
+        "PT": "Português do Brasil",
+        "EN": "Inglês",
+        "ES": "Espanhol",
+        "FR": "Francês",
+        "DE": "Alemão"
+    },
+    "FORM": {
+        "NAME": "Nome:",
+        "NAME_PLACEHOLDER": "Digite aqui seu primeiro Nome",
+        "SURNAME": "Sobrenome:",
+        "SURNAME_PLACEHOLDER": "Digite aqui seu Sobrenome",
+        "NATIVE_LANGUAGE": "Qual é o seu Idioma Nativo?"
+    },
+    "DROPDOWN": {
+        "VISIT_SITE": "Acessar o Site"
+    },
+    "PAGINATION": {
+        "PREVIOUS": "Anterior",
+        "NEXT": "Próximo",
+        "FIRST": "Primeiro",
+        "LAST": "Último"
     },
     "BUTTONS": {
         "PRIMARY": "Primário",
@@ -11,6 +35,49 @@
         "INFO": "Informação",
         "LIGHT": "Claro",
         "DARK": "Escuro"
+    },
+    "ALERTS": {
+        "SUCCESS": {
+            "TITLE": "Sucesso",
+            "TEXT": "Você leu com sucesso esta importante mensagem de alerta."
+        },
+        "INFO": {
+            "TITLE": "Atenção!",
+            "TEXT": "Este alerta precisa de sua atenção, mas não é super importante."
+        },
+        "WARNING": {
+            "TITLE": "Aviso!",
+            "TEXT": "Melhor verificar você mesmo, você não está parecendo muito bem."
+        },
+        "DANGER": {
+            "TITLE": "Perigo!",
+            "TEXT": "Quando ver essa mensagem, é que provavelmente você terá um erro no sistema."
+        }
+    },
+    "TABS": {
+        "TAB1": { "HEADING": "Aba 1", "CONTENT": "Texto da Aba 1" },
+        "TAB2": { "HEADING": "Aba 2", "CONTENT": "Texto da Aba 2" },
+        "TAB3": { "HEADING": "Aba 3", "CONTENT": "Texto da Aba 3" }
+    },
+    "TOOLTIP": {
+        "BUTTON": "Botão com Tooltip",
+        "TEXT": "Texto do Tooltip."
+    },
+    "ACCORDION": {
+        "ANGULAR": {
+            "HEADING": "O que é Angular",
+            "TEXT_BEFORE": "Frameworks SPA atualmente são um padrão de mercado quando falamos sobre desenvolvimento front-end. Neste artigo, vamos abordar um dos mais populares frameworks JavaScript da atualidade:",
+            "TEXT_AFTER": "."
+        },
+        "BOOTSTRAP": {
+            "HEADING": "O que é Bootstrap",
+            "TEXT": "Quando vamos criar um site, precisamos tomar diversas decisões, como qual banco de dados, linguagem e framework vamos usar, ou ainda onde faremos o deploy da aplicação."
+        },
+        "NGX": {
+            "HEADING": "ngx-bootstrap",
+            "TEXT": "Pacote i18n, que usaremos para traduzir nosso site em Angular.",
+            "MORE_INFO": "Mais informações: Clique aqui"
+        }
     },
     "SLIDES": {
         "FIRST": {
@@ -23,7 +90,7 @@
         },
         "THIRD": {
             "TITLE": "Terceiro Slide",
-            "SUBTITLE": "Aconselho não cair ai."
+            "SUBTITLE": "Aconselho não cair aí."
         }
     }
 }

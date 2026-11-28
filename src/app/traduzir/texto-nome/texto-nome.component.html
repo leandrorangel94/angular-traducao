@@ -1,4 +1,4 @@
-  <label class="form-label">Nome:</label>
-  <input class="form-control"
-         placeholder="Digite aqui seu primeiro Nome"
-         type="text" />
+<label class="form-label">{{ 'FORM.NAME' | translate }}</label>
+<input class="form-control"
+       [placeholder]="'FORM.NAME_PLACEHOLDER' | translate"
+       type="text" />

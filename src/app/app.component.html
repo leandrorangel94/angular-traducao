@@ -1,14 +1,13 @@
-<label><b>Escolha o Idioma do Site:</b>&nbsp;</label>
-<select  #listaIdiomas (change)="traduzirSite(listaIdiomas.value)" title="ListaIdiomas">
-  <option value="pt" selected="selected">Português do Brasil</option>
-  <option value="en">Inglês</option>  
+<label><b>{{ 'PAGE.LANGUAGE_PICKER' | translate }}</b>&nbsp;</label>
+<select #listaIdiomas (change)="traduzirSite(listaIdiomas.value)" title="ListaIdiomas">
+  <option value="pt" selected="selected">{{ 'LANGUAGES.PT' | translate }}</option>
+  <option value="en">{{ 'LANGUAGES.EN' | translate }}</option>
 </select>
 
 <div class="container">
   <form>
     <legend>
       <h1>{{ 'PAGE.TITLE' | translate }}</h1>
-      <!-- <h1 translate="PAGE.TITLE"></h1> -->
     </legend>
     <div class="row">
       <div class="col-4">

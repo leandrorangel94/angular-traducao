@@ -7,13 +7,7 @@ import { Component, OnInit } from '@angular/core';
 })
 export class ComboIdiomaNativoComponent implements OnInit {
 
-  idiomas = [
-    "Português do Brasil",
-    "Inglês",
-    "Espanhol",
-    "Francês",
-    "Alemão"
-  ];
+  idiomas = ["PT", "EN", "ES", "FR", "DE"];
 
   constructor() { }
 

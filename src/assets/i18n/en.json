@@ -1,16 +1,83 @@
 {
     "PAGE": {
-        "TITLE": "Translating my Angular site"
+        "TITLE": "Translating my Angular site",
+        "LANGUAGE_PICKER": "Choose the site language:"
+    },
+    "LANGUAGES": {
+        "PT": "Brazilian Portuguese",
+        "EN": "English",
+        "ES": "Spanish",
+        "FR": "French",
+        "DE": "German"
+    },
+    "FORM": {
+        "NAME": "Name:",
+        "NAME_PLACEHOLDER": "Type your first name here",
+        "SURNAME": "Surname:",
+        "SURNAME_PLACEHOLDER": "Type your surname here",
+        "NATIVE_LANGUAGE": "What is your native language?"
+    },
+    "DROPDOWN": {
+        "VISIT_SITE": "Visit the site"
+    },
+    "PAGINATION": {
+        "PREVIOUS": "Previous",
+        "NEXT": "Next",
+        "FIRST": "First",
+        "LAST": "Last"
     },
     "BUTTONS": {
         "PRIMARY": "Primary",
         "SECONDARY": "Secondary",
         "SUCCESS": "Success",
         "DANGER": "Danger",
-        "ATENTION": "Atention",
+        "ATENTION": "Warning",
         "INFO": "Information",
         "LIGHT": "Light",
         "DARK": "Dark"
+    },
+    "ALERTS": {
+        "SUCCESS": {
+            "TITLE": "Success",
+            "TEXT": "You have successfully read this important alert message."
+        },
+        "INFO": {
+            "TITLE": "Attention!",
+            "TEXT": "This alert needs your attention, but it's not super important."
+        },
+        "WARNING": {
+            "TITLE": "Warning!",
+            "TEXT": "Better check yourself, you don't look so good."
+        },
+        "DANGER": {
+            "TITLE": "Danger!",
+            "TEXT": "When you see this message, you probably have an error in the system."
+        }
+    },
+    "TABS": {
+        "TAB1": { "HEADING": "Tab 1", "CONTENT": "Tab 1 text" },
+        "TAB2": { "HEADING": "Tab 2", "CONTENT": "Tab 2 text" },
+        "TAB3": { "HEADING": "Tab 3", "CONTENT": "Tab 3 text" }
+    },
+    "TOOLTIP": {
+        "BUTTON": "Button with Tooltip",
+        "TEXT": "Tooltip text."
+    },
+    "ACCORDION": {
+        "ANGULAR": {
+            "HEADING": "What is Angular",
+            "TEXT_BEFORE": "SPA frameworks are currently a market standard when it comes to front-end development. In this article, we will cover one of the most popular JavaScript frameworks today:",
+            "TEXT_AFTER": "."
+        },
+        "BOOTSTRAP": {
+            "HEADING": "What is Bootstrap",
+            "TEXT": "When we create a website, we need to make several decisions, such as which database, language and framework to use, or where to deploy the application."
+        },
+        "NGX": {
+            "HEADING": "ngx-bootstrap",
+            "TEXT": "i18n package, which we will use to translate our Angular site.",
+            "MORE_INFO": "More information: Click here"
+        }
     },
     "SLIDES": {
         "FIRST": {

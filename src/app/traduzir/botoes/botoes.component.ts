@@ -1,5 +1,4 @@
 import { Component, OnInit } from '@angular/core';
-import { TranslateService } from '@ngx-translate/core';
 
 @Component({
   selector: 'app-botoes',
@@ -8,10 +7,9 @@ import { TranslateService } from '@ngx-translate/core';
 })
 export class BotoesComponent implements OnInit {
 
-  constructor(private translateService: TranslateService) { }
+  constructor() { }
 
   ngOnInit(): void {
-    this.translateService.setDefaultLang('pt');
   }
 
 }

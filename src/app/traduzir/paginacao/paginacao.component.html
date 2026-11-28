@@ -1,6 +1,6 @@
 <div class="alinhamentoTopo">
   <pagination [boundaryLinks]="true" [totalItems]="50"
-  previousText="Anterior" nextText="Próximo" firstText="Primeiro" lastText="Último">
-</pagination>
+    [previousText]="'PAGINATION.PREVIOUS' | translate" [nextText]="'PAGINATION.NEXT' | translate"
+    [firstText]="'PAGINATION.FIRST' | translate" [lastText]="'PAGINATION.LAST' | translate">
+  </pagination>
 </div>
-
